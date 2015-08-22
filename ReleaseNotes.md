@@ -1,6 +1,4 @@
-
----
-
+# ReleaseNotes
 
 **Changes in DeNovoGUI 1.5.2 (July 14. 2015):**
 
