@@ -1,1 +1,1 @@
-Welcome to the denovogui wiki!
+Welcome to the DeNovoGUI wiki!
