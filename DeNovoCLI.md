@@ -1,3 +1,5 @@
+# DeNovoCLI
+
 # DeNovoGUI Command Line Interface #
 
 The command line interface to DeNovoGUI, referred to as DeNovoCLI, makes is easy to use DeNovoGUI in a command line setting, for example as part of a bigger software pipeline.
@@ -6,24 +8,24 @@ DeNovoCLI takes a set of spectrum files as input and uses the [PepNovo+](http://
 
 Note that the spectra must be provided in the Mascot Generic File (mgf) format.
 
-The recommended way to generate an identification parameters file is via the DeNovoGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](http://code.google.com/p/compomics-utilities/wiki/IdentificationParametersCLI). The folders used in the processing can be set via [PathSettingsCLI](#PathSettingsCLI.md).
+The recommended way to generate an identification parameters file is via the DeNovoGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](https://github.com/compomics/compomics-utilities/wiki/IdentificationParametersCLI). The folders used in the processing can be set via [PathSettingsCLI](#pathsettingscli).
 
 **General command line:**
 
-```
+```java
 java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.DeNovoCLI [parameters]
 ```
 
 **Mandatory parameters:**
 
 ```
--spectrum_files	        Spectrum files (mgf format), comma separated list or an entire folder.
-                        Example: "file1.mgf, file2.mgf".
+-spectrum_files          Spectrum files (mgf format), comma separated list or an entire folder.
+                         Example: "file1.mgf, file2.mgf".
 
--output_folder		The output folder.
+-output_folder           The output folder.
 
--id_params	        A search parameters file. Generated from the GUI 
-                        or using the IdentificationParametersCLI.
+-id_params               A search parameters file. Generated from the GUI 
+                         or using the IdentificationParametersCLI.
 ```
 
 **Optional common parameters:**
@@ -38,7 +40,6 @@ java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.DeNovoCLI [parameters]
 -pnovo                  Turn the pNovo+ sequencing on or off.
                         (1: on, 0: off, default is '0') 
 ```
-
 
 **Optional advanced parameters:**
 
@@ -56,17 +57,15 @@ java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.DeNovoCLI [parameters]
                         Default is the number of cores available.
 ```
 
-[Go to top of page](#DeNovoGUI_Command_Line_Interface.md)
-
+[Go to top of page](#denovocli)
 
 ---
-
 
 ## PathSettingsCLI ##
 
 **Standard command line**
 
-```
+```java
 java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.PathSettingsCLI [parameters]
 ```
 
@@ -95,34 +94,29 @@ java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.PathSettingsCLI [parame
 -pride_annotation          Folder containing the PRIDE annotation preferences.
 ```
 
-
-[Go to top of page](#DeNovoGUI_Command_Line_Interface.md)
-
+[Go to top of page](#denovocli)
 
 ---
-
 
 ## Comma Separated List ##
 
 When using comma separated lists as input for the mgf files or the PTMs, please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
 
-```
+```java
 -spectrum_files "C:\..\file_1.mgf, C:\..\file_2.mgf"
 
 -variable_mods "oxidation of m, phosphorylation of s"
 ```
 
-[Go to top of page](#DeNovoGUI_Command_Line_Interface.md)
-
+[Go to top of page](#denovocli)
 
 ---
-
 
 ## Examples ##
 
 Here is an example for Windows using a search parameters file. _X_, _Y_ and _Z_ have to be replaced by the actual version of DeNovoGUI and _my folder_ by the folder containing the desired files:
 
-```
+```java
 java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.DeNovoCLI 
 -spectrum_files "C:/my_folder" 
 -output_folder "C:/my_folder/output"
@@ -131,14 +125,12 @@ java -cp DeNovoGUI-X.Y.Z.jar com.compomics.denovogui.cmd.DeNovoCLI
 
 _Note that for readability the commands are here split over multiple lines. When used the commands should of course be single lines._
 
-[Go to top of page](#DeNovoGUI_Command_Line_Interface.md)
-
+[Go to top of page](#denovocli)
 
 ---
-
 
 ## Help ##
 
 If you experience any problems with the command line or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker).
 
-[Go to top of page](#DeNovoGUI_Command_Line_Interface.md)
+[Go to top of page](#denovocli)
