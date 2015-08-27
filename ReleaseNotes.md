@@ -3,7 +3,8 @@
 ---
 
 **Changes in DeNovoGUI 1.6.0 (August 27. 2015):**
- 
+
+ * NEW FEATURE: PTM masses are now set via the atomic composition.
  * NEW FEATURE: The settings files are now called .par instead of .parameter.
 
  * FEATURE IMPROVEMENT: Improved the parsing of modifications from DirecTag output, such that PTMs targeting more than one residue can be parsed.
