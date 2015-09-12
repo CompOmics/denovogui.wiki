@@ -2,6 +2,15 @@
 
 ---
 
+**Changes in DeNovoGUI 1.7.1 (September 12. 2015):**
+
+ * BUG FIX: Novor fragment ion tolerances in ppm are now converted to Dalton in the backend (as ppm is not yet supported).
+
+ * LIBRARY UPDATE: Updated jsparklines to version 1.0.6.
+ * LIBRARY UPDATE: Updated utilities to version 4.0.5.
+
+---
+
 **Changes in DeNovoGUI 1.7.0 (September 3. 2015):**
 
  * NEW FEATURE: Added support for Novor.
