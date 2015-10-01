@@ -2,6 +2,14 @@
 
 ---
 
+**Changes in DeNovoGUI 1.7.7 (October 1. 2015):**
+
+ * FEATURE IMPROVEMENT: Improved how some of the dialogs resize in low screen resolution conditions.
+
+ * LIBRARY UPDATE: Updated utilities to version 4.0.11.
+
+---
+
 **Changes in DeNovoGUI 1.7.6 (October 1. 2015):**
 
  * BUG FIX: Corrected a typo on the sequencing handler resulting in a null pointer.
