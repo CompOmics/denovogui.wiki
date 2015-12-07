@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in DeNovoGUI 1.9.2 (December 7. 2015):**
+
+ * LIBRARY UPDATE: Updated utilities to version 4.1.15.
+
+----
+
 **Changes in DeNovoGUI 1.9.1 (December 3. 2015):**
 
  * FEATURE IMPROVEMENT: The de novo algorithm command lines used are now written to the log file.
