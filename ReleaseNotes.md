@@ -7,7 +7,7 @@
  * FEATURE IMPROVEMENT: Made sure that the 24 hour format is used in all time stamps.
  * FEATURE IMPROVEMENT: Corrected minor issues with the command line documentation and made it more readable.
 
- * LIBRARY UPDATE: Updated utilities to version 4.3.5.
+ * LIBRARY UPDATE: Updated utilities to version 4.3.6.
 
 ----
 
