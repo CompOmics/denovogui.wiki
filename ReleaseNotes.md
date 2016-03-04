@@ -6,7 +6,6 @@
 
  * BUG FIX: Fixed bugs in the loading of Novor result files. 
  * BUG FIX: Fixed bugs in the display of fixed and variable modifications.
- * BUG FIX: Fixed bugs in the display of fixed and variable modifications.
 
  * LIBRARY UPDATE: Updated utilities to version 4.5.3.
 
