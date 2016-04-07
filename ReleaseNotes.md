@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in DeNovoGUI 1.10.3 (April 7. 2016):**
+
+ * LIBRARY UPDATE: Updated utilities to version 4.5.11.
+
+----
+
 **Changes in DeNovoGUI 1.10.2 (April 1. 2016):**
 
  * BUG FIX: Fixed bugs in the modification type for "Dimethylation of peptide N-term 2H(4)" and "Dimethylation of peptide N-term".
