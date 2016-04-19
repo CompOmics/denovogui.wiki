@@ -2,6 +2,12 @@
 
 ---
 
+**Changes in DeNovoGUI 1.10.4 (April 19. 2016):**
+
+ * LIBRARY UPDATE: Updated utilities to version 4.5.12.
+
+----
+
 **Changes in DeNovoGUI 1.10.3 (April 7. 2016):**
 
  * LIBRARY UPDATE: Updated utilities to version 4.5.11.
