@@ -7,6 +7,8 @@
  * FEATURE IMPROVEMENT: Improvements to the identification parameters.
  * FEATURE IMPROVEMENT: Improved the use of the cache.
 
+ * BUG FIX: Corrected bugs in the DirectTag settings dialog.
+
  * LIBRARY UPDATE: Updated utilities to version 4.8.4.
 
 ----
